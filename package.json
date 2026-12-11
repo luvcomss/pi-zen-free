@@ -1,5 +1,5 @@
 {
-  "name": "pi-zen",
+  "name": "pi-zen-free",
   "version": "0.1.0",
   "description": "Use the OpenCode Zen free tier from Pi. A small Bun shim owns the HTTPS leg (Zen gates on the TLS fingerprint) and rides your own rotating egress lane.",
   "type": "module",
@@ -31,10 +31,10 @@
   },
   "repository": {
     "type": "git",
-    "url": "https://github.com/luvcomss/pi-zen"
+    "url": "git+https://github.com/luvcomss/pi-zen-free.git"
   },
   "bugs": {
-    "url": "https://github.com/luvcomss/pi-zen/issues"
+    "url": "https://github.com/luvcomss/pi-zen-free/issues"
   },
-  "homepage": "https://github.com/luvcomss/pi-zen#readme"
+  "homepage": "https://github.com/luvcomss/pi-zen-free#readme"
 }

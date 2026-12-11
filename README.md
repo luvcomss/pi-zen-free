@@ -32,14 +32,23 @@ Pi (Node) ──HTTP──▶ 127.0.0.1:8892 (Bun shim) ──HTTPS──▶ ope
 
 ## Install
 
+From npm (recommended):
+
 ```bash
-pi install git:github.com/luvcomss/pi-zen
+pi install npm:pi-zen-free
+```
+
+or straight from git:
+
+```bash
+pi install git:github.com/luvcomss/pi-zen-free
 ```
 
 or, for one run without adding it to settings:
 
 ```bash
-pi -e git:github.com/luvcomss/pi-zen
+pi -e npm:pi-zen-free
+pi -e git:github.com/luvcomss/pi-zen-free
 ```
 
 Then in Pi run `/zen models` to list the free models, and pick one with `/model`
