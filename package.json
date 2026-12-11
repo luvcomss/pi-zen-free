@@ -30,10 +30,10 @@
   },
   "repository": {
     "type": "git",
-    "url": "https://github.com/YOURNAME/pi-zen"
+    "url": "https://github.com/luvcomss/pi-zen"
   },
   "bugs": {
-    "url": "https://github.com/YOURNAME/pi-zen/issues"
+    "url": "https://github.com/luvcomss/pi-zen/issues"
   },
-  "homepage": "https://github.com/YOURNAME/pi-zen#readme"
+  "homepage": "https://github.com/luvcomss/pi-zen#readme"
 }
