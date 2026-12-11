@@ -20,6 +20,7 @@
     "src/",
     "assets/",
     "README.md",
+    "CHANGELOG.md",
     "LICENSE"
   ],
   "engines": {
